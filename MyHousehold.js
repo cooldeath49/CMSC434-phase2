@@ -1,4 +1,4 @@
-localStorage.clear();
+// localStorage.clear();
 // Sample data, used the first time the page is opened. After that, profiles and
 // chores are saved in localStorage so they stick around between visits.
 const defaultProfiles = [
@@ -107,8 +107,7 @@ function openProfileDialog(profile) {
 
     if (profile) {
         document.getElementById("profileName").value = profile.name;
-        profileForm.querySelector("input[name='skill'][value='" + profile.skill + "']").checked = true;
-
+        document.getElementById("profileSkill").value = profile.skill;
         const allergyBoxes = [...profileForm.querySelectorAll("input[name='allergy']")];
         const otherAllergies = [];
         for (const allergy of profile.allergies) {
@@ -140,7 +139,7 @@ profileForm.addEventListener("submit", function (event) {
 
     const profile = {
         name: name,
-        skill: profileForm.querySelector("input[name='skill']:checked").value,
+        skill: document.getElementById("profileSkill").value,
         allergies: allergies
     };
 
