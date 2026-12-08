@@ -24,11 +24,11 @@
         <h1>Recipes</h1>
       </div>
     </div>
-      <div class="search-bar">
-        <img class="search-icon" src="icons/search.png" width="25" height="25" />
-        <input type="text" id="search-input" placeholder="Search by name...">
-        <img id="filter-icon" src="icons/filter.png" width="25" height="25" onclick="toggleFilter()" />
-      </div>
+    <div class="search-bar">
+      <img class="search-icon" src="icons/search.png" width="25" height="25" />
+      <input type="text" id="search-input" placeholder="Search by name...">
+      <img id="filter-icon" src="icons/filter.png" width="25" height="25" onclick="toggleFilter()" />
+    </div>
     <!-- HEADER -->
 
     <div id="add-form">
@@ -55,13 +55,66 @@
         <legend>Ingredients</legend>
 
         <div id="ingredients">
-          <div id="ingredients-list"></div>
+          <div id="ingredients-list">
+
+            <!-- example ingredient -->
+            <div class="ingredient">
+              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
+              <div class="ingredient-dash">- </div>
+              <input type="text" class="ingredient-text" placeholder="Ingredients here..." maxlength="50" />
+              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
+            </div>
+
+            <div class="ingredient">
+              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
+              <div class="ingredient-dash">- </div>
+              <input type="text" class="ingredient-text" placeholder="Ingredients here..." maxlength="50" />
+              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
+            </div>
+
+            <div class="ingredient">
+              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
+              <div class="ingredient-dash">- </div>
+              <input type="text" class="ingredient-text" placeholder="Ingredients here..." maxlength="50" />
+              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
+            </div>
+
+            <div class="ingredient">
+              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
+              <div class="ingredient-dash">- </div>
+              <input type="text" class="ingredient-text" placeholder="Ingredients here..." maxlength="50" />
+              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
+            </div>
+
+            <div class="ingredient">
+              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
+              <div class="ingredient-dash">- </div>
+              <input type="text" class="ingredient-text" placeholder="Ingredients here..." maxlength="50" />
+              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
+            </div>
+
+            <div class="ingredient">
+              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
+              <div class="ingredient-dash">- </div>
+              <input type="text" class="ingredient-text" placeholder="Ingredients here..." maxlength="50" />
+              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
+            </div>
+
+            <div class="add-ingredient">
+              <div class="ingredient-dash">- </div>
+              <!-- <img id="add-ingredient-button" src="icons/add.png" width="25" height="25" onclick="addIngredient()" /> -->
+              <input type="text" class="ingredient-text" placeholder="Add ingredient..." maxlength="50" />
+
+
+
+            </div>
+          </div>
+
 
           <!-- bottom unit, will always be here -->
-          <div id="add-ingredient">
-            <img id="add-ingredient-button" src="icons/add.png" width="25" height="25" onclick="addIngredient()" />
-            <input type="text" id="add-ingredient-text" placeholder="Ingredients here..." maxlength="50" />
-          </div>
+
+
+
         </div>
       </fieldset>
 
@@ -69,14 +122,108 @@
       <fieldset class="fieldset">
         <legend>Instructions</legend>
 
-        <div id="instructions">
-          <div id="instructions-list"></div>
+        <div id="ingredients">
+          <div id="ingredients-list">
 
-          <!-- bottom instruction unit, will always be here -->
-          <div id="add-instruction">
-            <img id="add-instruction-button" src="icons/add.png" width="25" height="25" onclick="addInstruction()" />
-            <input type="text" id="add-instruction-text" placeholder="Instruction here..." maxlength="100" />
+            <!-- example ingredient -->
+              <div class="ingredient">
+              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
+              <div class="ingredient-dash">- </div>
+              <input type="text" class="ingredient-text" placeholder="Instructions here..." maxlength="50" />
+              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
+            </div>
+
+            <div class="ingredient">
+              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
+              <div class="ingredient-dash">- </div>
+              <input type="text" class="ingredient-text" placeholder="Ingredients here..." maxlength="50" />
+              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
+            </div>
+
+            <div class="ingredient">
+              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
+              <div class="ingredient-dash">- </div>
+              <input type="text" class="ingredient-text" placeholder="Ingredients here..." maxlength="50" />
+              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
+            </div>
+            <div class="ingredient">
+              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
+              <div class="ingredient-dash">- </div>
+              <input type="text" class="ingredient-text" placeholder="Instructions here..." maxlength="50" />
+              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
+            </div>
+
+            <div class="ingredient">
+              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
+              <div class="ingredient-dash">- </div>
+              <input type="text" class="ingredient-text" placeholder="Ingredients here..." maxlength="50" />
+              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
+            </div>
+
+            <div class="ingredient">
+              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
+              <div class="ingredient-dash">- </div>
+              <input type="text" class="ingredient-text" placeholder="Ingredients here..." maxlength="50" />
+              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
+            </div>
+            
+            <div class="ingredient">
+              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
+              <div class="ingredient-dash">- </div>
+              <input type="text" class="ingredient-text" placeholder="Instructions here..." maxlength="50" />
+              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
+            </div>
+
+            <div class="ingredient">
+              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
+              <div class="ingredient-dash">- </div>
+              <input type="text" class="ingredient-text" placeholder="Ingredients here..." maxlength="50" />
+              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
+            </div>
+
+            <div class="ingredient">
+              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
+              <div class="ingredient-dash">- </div>
+              <input type="text" class="ingredient-text" placeholder="Ingredients here..." maxlength="50" />
+              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
+            </div>
+            
+            <div class="ingredient">
+              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
+              <div class="ingredient-dash">- </div>
+              <input type="text" class="ingredient-text" placeholder="Instructions here..." maxlength="50" />
+              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
+            </div>
+
+            <div class="ingredient">
+              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
+              <div class="ingredient-dash">- </div>
+              <input type="text" class="ingredient-text" placeholder="Ingredients here..." maxlength="50" />
+              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
+            </div>
+
+            <div class="ingredient">
+              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
+              <div class="ingredient-dash">- </div>
+              <input type="text" class="ingredient-text" placeholder="Ingredients here..." maxlength="50" />
+              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
+            </div>
+
+            <div class="add-ingredient">
+              <div class="ingredient-dash">- </div>
+              <!-- <img id="add-ingredient-button" src="icons/add.png" width="25" height="25" onclick="addIngredient()" /> -->
+              <input type="text" class="ingredient-text" placeholder="Add instruction..." maxlength="50" />
+
+
+
+            </div>
           </div>
+
+
+          <!-- bottom unit, will always be here -->
+
+
+
         </div>
       </fieldset>
       <div class="buttons">
@@ -127,7 +274,16 @@
       <div class="button" onClick="togglePill('ingredients', 'close')">Close</div>
     </div>
 
+    <div id="confirm-delete">
+      <h2>Are you sure you want to delete this recipe?</h2>
+      <div id="deleting-buttons">
+        <div class="button">Yes</div>
+        <div class="button">No</div>
+      </div>
+    </div>
+
     <div id="view-recipe">
+
       <div id="title">
         <h1>Lorum Ipsum</h1>
       </div>

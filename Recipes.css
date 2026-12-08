@@ -19,12 +19,43 @@ body {
   border-top: 5px solid black;
 }
 
+#confirm-delete {
+  position: absolute;
+  margin: auto;
+  display: none; 
+  flex-direction: column;
+  width: 15vw;
+  height: fit-content;
+  background-color: #fdf7f1;
+  z-index: 30;
+  inset: 0;
+  text-align: center;
+  align-items: center;
+  border: 3px solid black;
+  overflow: scroll;
+  overflow-x: hidden;
+  padding: 20px;
+  gap: 5px;
+  scrollbar-width: none;
+  border-radius: 20px;
+}
+
+#deleting-buttons {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+}
+
 #page-title {
   display: flex;
   gap: 10px;
   /* padding: 10px; */
   align-items: center;
   justify-content: center;
+}
+
+.remove-ingredient {
+  margin-left: auto;
 }
 
 .search-bar {
@@ -165,6 +196,11 @@ body {
   border-radius: 20px;
 }
 
+#add-form {
+  /* max-height: 700px; */
+  /* overflow-y: auto; */
+}
+
 #view-filters {
   width: 180px;
   inset: unset;
@@ -215,6 +251,7 @@ body {
   align-items: center;
   /* justify-content: center; */
   margin-bottom: 1rem;
+  padding: 0.5rem 0.5rem;
 }
 
 #duration {
@@ -325,19 +362,21 @@ select {
 }
 
 #add-instruction-text,
-#add-ingredient-text {
+.ingredient-text {
   height: 18px;
   font-size: 14px;
   width: 100%;
+  border: none;
+  background-color: #fdf7f1;
 }
 
 .instruction,
-.ingredient {
+.ingredient, .add-ingredient {
   /*actual unit of instruction to be added*/
   display: flex;
   flex-direction: row;
   align-items: center;
-  gap: 10px;
+  gap: 5px;
   text-align: left;
 }
 
