@@ -27,12 +27,16 @@
     <div class="search-bar">
       <img class="search-icon" src="icons/search.png" width="25" height="25" />
       <input type="text" id="search-input" placeholder="Search by name...">
-      <img id="filter-icon" src="icons/filter.png" width="25" height="25" onclick="toggleFilter()" />
+      <div class="button search-button">Filter</div>
+      <div class="button search-button" onclick="toggleFilter()">Sort</div>
+      <!-- <img id="filter-icon" src="icons/filter.png" width="25" height="25" onclick="toggleFilter()" /> -->
     </div>
     <!-- HEADER -->
 
     <div id="add-form">
+      <div id="add-form-header">
       <h1>Add Recipe</h1>
+      </div>
 
       <!-- general -->
       <fieldset class="fieldset">
@@ -226,7 +230,7 @@
 
         </div>
       </fieldset>
-      <div class="buttons">
+      <div id="add-form-footer" class="buttons">
         <submit class="button" id="submit-recipe" onclick="addRecipe()">Add Recipe</submit>
         <div class="button" id="close-recipe" onclick="closeRecipeForm()">Close</div>
       </div>
