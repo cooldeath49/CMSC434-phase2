@@ -87,7 +87,7 @@ body {
 
 #fieldset-below {
   padding: 10px;
-  font-size: 1rem;
+  font-size: 20px;
 }
 
 #filter-icon {
@@ -271,7 +271,7 @@ body {
 }
 
 .fieldset {
-  font-size: 16px;
+  font-size: 20px;
   display: flex;
   flex-direction: column;
   width: fit-content;
@@ -289,7 +289,7 @@ body {
 input,
 select {
   height: 24px;
-  font-size: 16px;
+  font-size: 20px;
 }
 
 #no-match {
@@ -378,7 +378,7 @@ select {
   /* justify-content: left; */
   /* align-items: left; */
   width: 400px;
-  font-size: 16px;
+  font-size: 20px;
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -389,12 +389,9 @@ select {
   /*list where all the  go*/
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 20px;
 }
 
-#ingredients-list {
-  gap: 5px;
-}
 
 #add-instruction,
 #add-ingredient {
@@ -411,8 +408,8 @@ select {
 
 #add-instruction-text,
 .ingredient-text {
-  height: 18px;
-  font-size: 14px;
+  height: 20px;
+  font-size: 20px;
   width: 100%;
   border: none;
   background-color: #fdf7f1;
