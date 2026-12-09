@@ -6,6 +6,7 @@ let zaElement = document.getElementById("sort-za");
 let tempIngredients = [];
 let filterIngredients = [];
 let tempInstructions = [];
+let sortOpen = false;
 let filterOpen = false;
 let currSort = "az";
 let difficultyFilter = null;
@@ -315,6 +316,16 @@ function renderList() {
 }
 
 function toggleFilter() {
+  if (!sortOpen) {
+    document.getElementById("view-sort").style.display = "flex";
+    sortOpen = true;
+  } else {
+    document.getElementById("view-sort").style.display = "none";
+    sortOpen = false;
+  }
+}
+
+function toggleOpenFilter() {
   if (!filterOpen) {
     document.getElementById("view-filters").style.display = "flex";
     filterOpen = true;

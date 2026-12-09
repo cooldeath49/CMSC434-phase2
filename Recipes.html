@@ -27,7 +27,7 @@
     <div class="search-bar">
       <img class="search-icon" src="icons/search.png" width="25" height="25" />
       <input type="text" id="search-input" placeholder="Search by name...">
-      <div class="button search-button">Filter</div>
+      <div class="button search-button" onclick="toggleOpenFilter()">Filter</div>
       <div class="button search-button" onclick="toggleFilter()">Sort</div>
       <!-- <img id="filter-icon" src="icons/filter.png" width="25" height="25" onclick="toggleFilter()" /> -->
     </div>
@@ -35,7 +35,7 @@
 
     <div id="add-form">
       <div id="add-form-header">
-      <h1>Add Recipe</h1>
+        <h1>Add Recipe</h1>
       </div>
 
       <!-- general -->
@@ -83,26 +83,6 @@
               <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
             </div>
 
-            <div class="ingredient">
-              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
-              <div class="ingredient-dash">- </div>
-              <input type="text" class="ingredient-text" placeholder="Ingredients here..." maxlength="50" />
-              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
-            </div>
-
-            <div class="ingredient">
-              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
-              <div class="ingredient-dash">- </div>
-              <input type="text" class="ingredient-text" placeholder="Ingredients here..." maxlength="50" />
-              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
-            </div>
-
-            <div class="ingredient">
-              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
-              <div class="ingredient-dash">- </div>
-              <input type="text" class="ingredient-text" placeholder="Ingredients here..." maxlength="50" />
-              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
-            </div>
 
             <div class="add-ingredient">
               <div class="ingredient-dash">- </div>
@@ -130,26 +110,7 @@
           <div id="ingredients-list">
 
             <!-- example ingredient -->
-              <div class="ingredient">
-              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
-              <div class="ingredient-dash">- </div>
-              <input type="text" class="ingredient-text" placeholder="Instructions here..." maxlength="50" />
-              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
-            </div>
 
-            <div class="ingredient">
-              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
-              <div class="ingredient-dash">- </div>
-              <input type="text" class="ingredient-text" placeholder="Ingredients here..." maxlength="50" />
-              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
-            </div>
-
-            <div class="ingredient">
-              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
-              <div class="ingredient-dash">- </div>
-              <input type="text" class="ingredient-text" placeholder="Ingredients here..." maxlength="50" />
-              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
-            </div>
             <div class="ingredient">
               <img class="ing-move" src="icons/ingredient-move.png" width="10" />
               <div class="ingredient-dash">- </div>
@@ -160,20 +121,6 @@
             <div class="ingredient">
               <img class="ing-move" src="icons/ingredient-move.png" width="10" />
               <div class="ingredient-dash">- </div>
-              <input type="text" class="ingredient-text" placeholder="Ingredients here..." maxlength="50" />
-              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
-            </div>
-
-            <div class="ingredient">
-              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
-              <div class="ingredient-dash">- </div>
-              <input type="text" class="ingredient-text" placeholder="Ingredients here..." maxlength="50" />
-              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
-            </div>
-            
-            <div class="ingredient">
-              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
-              <div class="ingredient-dash">- </div>
               <input type="text" class="ingredient-text" placeholder="Instructions here..." maxlength="50" />
               <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
             </div>
@@ -181,35 +128,7 @@
             <div class="ingredient">
               <img class="ing-move" src="icons/ingredient-move.png" width="10" />
               <div class="ingredient-dash">- </div>
-              <input type="text" class="ingredient-text" placeholder="Ingredients here..." maxlength="50" />
-              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
-            </div>
-
-            <div class="ingredient">
-              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
-              <div class="ingredient-dash">- </div>
-              <input type="text" class="ingredient-text" placeholder="Ingredients here..." maxlength="50" />
-              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
-            </div>
-            
-            <div class="ingredient">
-              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
-              <div class="ingredient-dash">- </div>
               <input type="text" class="ingredient-text" placeholder="Instructions here..." maxlength="50" />
-              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
-            </div>
-
-            <div class="ingredient">
-              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
-              <div class="ingredient-dash">- </div>
-              <input type="text" class="ingredient-text" placeholder="Ingredients here..." maxlength="50" />
-              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
-            </div>
-
-            <div class="ingredient">
-              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
-              <div class="ingredient-dash">- </div>
-              <input type="text" class="ingredient-text" placeholder="Ingredients here..." maxlength="50" />
               <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
             </div>
 
@@ -237,7 +156,7 @@
 
     </div>
 
-    <div id="view-filters">
+    <div id="view-sort">
       <h1>Sort By</h1>
       <div class="buttons sort-buttons">
         <div class="button active" id="sort-az" onclick="toggleSort('az')">
@@ -253,8 +172,30 @@
             Longest-Shortest
           </div>-->
       </div>
+      <div class="button" onclick="toggleFilter()">Close</div>
 
     </div>
+
+    <div id="view-filters">
+      <h1>Filters</h1>
+      <div class="buttons sort-buttons">
+        <div class="button">
+          Difficulty
+        </div>
+        <div class="button">
+          Ingredient
+        </div>
+        <!--<div class="button" id="sort-time-shortest" onclick="toggleSort('shortest')">
+            Shortest-Longest
+          </div>
+          <div class="button" id="sort-time-longest" onclick="toggleSort('longest')">
+            Longest-Shortest
+          </div>-->
+      </div>
+      <div class="button" onclick="toggleOpenFilter()">Close</div>
+
+    </div>
+
 
     <div class="filter-attribute" id="filter-difficulty">
       <h1>Difficulty</h1>
@@ -269,12 +210,24 @@
     <div class="filter-attribute" id="filter-ingredients">
       <h1>Ingredients</h1>
       <div id="filter-ingredient-list" style="display: flex; flex-direction: column">
+       
+        <div class="ingredient">
+          <div class="ingredient-dash">- </div>
+          <input type="text" class="ingredient-text" placeholder="Ingredient here..." maxlength="50" />
+          <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
+        </div> 
 
+        <div class="add-ingredient">
+          <div class="ingredient-dash">- </div>
+          <!-- <img id="add-ingredient-button" src="icons/add.png" width="25" height="25" onclick="addIngredient()" /> -->
+          <input type="text" class="ingredient-text" placeholder="Add an ingredient to filter..." maxlength="50" />
+
+
+
+        </div>
       </div>
-      <div id="add-ingredient">
-        <img id="add-ingredient-button" src="icons/add.png" width="25" height="25" onclick="addIngredientToFilter()" />
-        <input type="text" id="filter-ingredient-text" placeholder="Ingredient name..." maxlength="50" />
-      </div>
+
+
       <div class="button" onClick="togglePill('ingredients', 'close')">Close</div>
     </div>
 
@@ -336,14 +289,14 @@
 
     </div>
 
-    <div id="pills-div">
+    <!-- <div id="pills-div">
       <div class="pill" id="difficulty-pill" onclick="togglePill('difficulty', 'open')">
         Difficulty
       </div>
       <div class="pill" id="ingredients-pill" onclick="togglePill('ingredients', 'open')">
         Ingredients
       </div>
-    </div>
+    </div> -->
 
     <img id="add-button" src="icons/add.png" width="50" height="50" onclick="openRecipeForm()" />
     <footer>
