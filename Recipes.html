@@ -43,7 +43,8 @@
         <legend>General</legend>
         <label for="recipe-name">Recipe Name</label>
         <input type="text" id="recipe-name" />
-        <label for="difficulty">Difficulty</label>
+        <div id="fieldset-below">
+<label for="difficulty">Difficulty</label>
         <select name="difficulty" id="difficulty">
           <option value="Easy">Easy</option>
           <option value="Medium">Medium</option>
@@ -51,6 +52,8 @@
         </select>
         <label for="duration">Duration</label>
         <input type="text" id="duration" />
+        </div>
+        
       </fieldset>
 
       <!-- ingredients -->
@@ -62,6 +65,26 @@
           <div id="ingredients-list">
 
             <!-- example ingredient -->
+             <div class="ingredient">
+              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
+              <div class="ingredient-dash">- </div>
+              <input type="text" class="ingredient-text" placeholder="Ingredients here..." maxlength="50" />
+              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
+            </div>
+
+            <div class="ingredient">
+              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
+              <div class="ingredient-dash">- </div>
+              <input type="text" class="ingredient-text" placeholder="Ingredients here..." maxlength="50" />
+              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
+            </div>
+
+            <div class="ingredient">
+              <img class="ing-move" src="icons/ingredient-move.png" width="10" />
+              <div class="ingredient-dash">- </div>
+              <input type="text" class="ingredient-text" placeholder="Ingredients here..." maxlength="50" />
+              <img class="remove-ingredient" src="icons/trash.png" width="20" height="20" onclick="" />
+            </div>
             <div class="ingredient">
               <img class="ing-move" src="icons/ingredient-move.png" width="10" />
               <div class="ingredient-dash">- </div>

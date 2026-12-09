@@ -85,6 +85,11 @@ body {
   display: flex;
 }
 
+#fieldset-below {
+  padding: 10px;
+  font-size: 1rem;
+}
+
 #filter-icon {
   margin-left: auto;
   padding: 5px;
@@ -266,7 +271,7 @@ body {
 }
 
 .fieldset {
-  font-size: 1.5rem;
+  font-size: 16px;
   display: flex;
   flex-direction: column;
   width: fit-content;
@@ -284,7 +289,7 @@ body {
 input,
 select {
   height: 24px;
-  font-size: 20px;
+  font-size: 16px;
 }
 
 #no-match {
